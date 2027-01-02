@@ -61,11 +61,11 @@ export default function AuthForm() {
 
         <div className="auth-divider">O CONTINÚA CON</div>
         <div className="social">
-          <button className="btn ghost whitespace-pre" type="button">
-            {"◆  GOOGLE"}
+          <button className="btn ghost" type="button">
+            ◆ GOOGLE
           </button>
-          <button className="btn ghost whitespace-pre" type="button">
-            {"▣  GITHUB"}
+          <button className="btn ghost" type="button">
+            ▣ GITHUB
           </button>
         </div>
 

@@ -8,6 +8,8 @@ const pressStart = Press_Start_2P({
   variable: "--font-press-start",
   weight: "400",
   subsets: ["latin"],
+  // El fallback ajustado escala los glifos que la fuente no trae (♥, ≡).
+  adjustFontFallback: false,
 });
 
 const jetbrainsMono = JetBrains_Mono({

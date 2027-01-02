@@ -94,21 +94,21 @@ Estilos: reutilizar las clases ya presentes en `app/globals.css`; los estilos in
 
 ## Acceptance criteria
 
-- [ ] `npm run build` y `npm run lint` terminan sin errores.
-- [ ] Las cinco rutas cargan por URL directa y se ven como su plantilla.
-- [ ] `/games/no-existe` y `/games/no-existe/play` muestran 404.
-- [ ] El Nav marca "Biblioteca" en `/`, detalle y reproductor, y "Salón de la Fama" en `/hall-of-fame`.
-- [ ] El menú hamburguesa abre y cierra en móvil, y se cierra al navegar.
-- [ ] Buscar y filtrar por categoría actualiza la rejilla; sin coincidencias aparece "NO HAY RESULTADOS".
-- [ ] Clic en una tarjeta o en "JUGAR" lleva a `/games/[id]`; "JUGAR AHORA" lleva a `/games/[id]/play`.
-- [ ] En el reproductor la puntuación sube; PAUSA la detiene y REANUDAR la continúa.
-- [ ] FIN abre el modal; GUARDAR muestra "PUNTUACIÓN GUARDADA"; "JUGAR DE NUEVO" reinicia.
-- [ ] Salir del reproductor y volver a entrar empieza una partida nueva.
-- [ ] En `/login`, la pestaña "CREAR CUENTA" añade el campo de correo; enviar el formulario o "JUGAR COMO INVITADO" lleva a `/`.
-- [ ] Los botones GOOGLE y GITHUB no hacen nada.
-- [ ] Cambiar de pestaña en el Salón actualiza podio y tabla.
-- [ ] Nada se escribe en `localStorage`.
-- [ ] Sin errores de hidratación ni de consola.
+- [x] `npm run build` y `npm run lint` terminan sin errores.
+- [x] Las cinco rutas cargan por URL directa y se ven como su plantilla.
+- [x] `/games/no-existe` y `/games/no-existe/play` muestran 404.
+- [x] El Nav marca "Biblioteca" en `/`, detalle y reproductor, y "Salón de la Fama" en `/hall-of-fame`.
+- [x] El menú hamburguesa abre y cierra en móvil, y se cierra al navegar.
+- [x] Buscar y filtrar por categoría actualiza la rejilla; sin coincidencias aparece "NO HAY RESULTADOS".
+- [x] Clic en una tarjeta o en "JUGAR" lleva a `/games/[id]`; "JUGAR AHORA" lleva a `/games/[id]/play`.
+- [x] En el reproductor la puntuación sube; PAUSA la detiene y REANUDAR la continúa.
+- [x] FIN abre el modal; GUARDAR muestra "PUNTUACIÓN GUARDADA"; "JUGAR DE NUEVO" reinicia.
+- [x] Salir del reproductor y volver a entrar empieza una partida nueva.
+- [x] En `/login`, la pestaña "CREAR CUENTA" añade el campo de correo; enviar el formulario o "JUGAR COMO INVITADO" lleva a `/`.
+- [x] Los botones GOOGLE y GITHUB no hacen nada.
+- [x] Cambiar de pestaña en el Salón actualiza podio y tabla.
+- [x] Nada se escribe en `localStorage`.
+- [x] Sin errores de hidratación ni de consola.
 
 ## Decisions
 

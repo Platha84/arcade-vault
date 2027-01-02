@@ -8,16 +8,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Arcade Vault: plataforma para jugar online y competir por puntuación. Aún es el scaffold de `create-next-app`; no hay juegos, datos ni backend.
 
-## Comandos
-
-```bash
-npm run dev      # servidor de desarrollo
-npm run build    # build de producción
-npm run start    # sirve el build
-npm run lint     # ESLint (flat config); un archivo: npx eslint app/page.tsx
-npx next typegen && npx tsc --noEmit   # typecheck (typegen genera LayoutProps, PageProps, etc.)
-```
-
 No hay framework de tests configurado.
 
 ## Flujo de trabajo: Spec Driven Design
@@ -27,6 +17,10 @@ Las funcionalidades se desarrollan con `/spec` (especificar) y luego `/spec-impl
 ```bash
 npx skills@latest add Klerith/fernando-skills
 ```
+
+## Skills
+
+Usa siempre /frontend-design para diseñar la interfaz de usuario
 
 ## Arquitectura
 

@@ -15,4 +15,12 @@ https://github.com/Klerith/fernando-skills
 npx skills@latest add Klerith/fernando-skills
 ```
 
-## Hola Mundo
+## Comandos
+
+```bash
+npm run dev      # servidor de desarrollo
+npm run build    # build de producción
+npm run start    # sirve el build
+npm run lint     # ESLint (flat config); un archivo: npx eslint app/page.tsx
+npx next typegen && npx tsc --noEmit   # typecheck (typegen genera LayoutProps, PageProps, etc.)
+```

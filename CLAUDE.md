@@ -18,6 +18,10 @@ Las funcionalidades se desarrollan con `/spec` (especificar) y luego `/spec-impl
 npx skills@latest add Klerith/fernando-skills
 ```
 
+## Skills
+
+Usa siempre /frontend-design para diseñar la interfaz de usuario
+
 ## Arquitectura
 
 Next.js 16 (App Router, `app/`), React 19, TypeScript estricto, Tailwind 4. Alias `@/*` apunta a la raíz del repo.
